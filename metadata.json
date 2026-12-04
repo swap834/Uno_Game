@@ -1,0 +1,6 @@
+{
+  "name": "UNO Card Game",
+  "description": "A colorful, beginner-friendly one-page UNO card game built with HTML, CSS, and JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
